@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile View Emulation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <div class="header-row">
+        <h1>Mobile View</h1>
+        <span class="badge">Preview</span>
+      </div>
+
+      <p class="subtle-copy">Opens the current page in a separate mobile-style preview window.</p>
+
+      <label for="deviceSelect">Device preset</label>
+      <select id="deviceSelect">
+        <option value="iphone-15">iPhone 15</option>
+        <option value="iphone-se">iPhone SE</option>
+        <option value="pixel-8">Pixel 8</option>
+        <option value="galaxy-s24">Galaxy S24</option>
+        <option value="vivo-android">Vivo Android</option>
+        <option value="samsung-a-series">Samsung Galaxy A Series</option>
+        <option value="nokia-android">Nokia Android</option>
+        <option value="motorola-android">Motorola Android</option>
+        <option value="xiaomi-android">Xiaomi Android</option>
+        <option value="huawei-android">Huawei Android</option>
+        <option value="oppo-android">Oppo Android</option>
+        <option value="ipad-mini">iPad Mini</option>
+        <option value="nexus-7">Nexus 7</option>
+        <option value="oneplus-12">OnePlus 12</option>
+      </select>
+
+      <label for="orientationSelect">Orientation</label>
+      <select id="orientationSelect">
+        <option value="portrait">Portrait</option>
+        <option value="landscape">Landscape</option>
+      </select>
+
+      <div class="controls">
+        <button id="applyButton">Apply View</button>
+        <button id="resetButton" class="secondary">Reset</button>
+      </div>
+
+      <p id="statusMessage" class="status">Choose a device and orientation to preview the page in a mobile frame.</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
